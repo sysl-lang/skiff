@@ -284,4 +284,6 @@ skiff met it in the stream cores tests (`skiff.cores`), which reached `StreamBuf
 `commit_write` (generic, `private[kernel]`) but were refused `write_at` and `read_at` (not generic). Those
 steps are `private[skiff]` now, which is what was meant; nothing depends on the bug.
 
-Status: open; a compiler bug, sent to the sysl session.
+Status: fixed (probed on sysl 0.15.0: the generic call is refused with `method 'generic' of
+'top.inner.Box' is private to module 'top.inner'`). The stream steps stay `private[skiff]` because the
+`skiff.cores` tests, outside `kernel`, call them.
