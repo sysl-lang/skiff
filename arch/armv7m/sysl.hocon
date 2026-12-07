@@ -5,7 +5,7 @@
 package {
   name    = "armv7m"
   version = "0.0.1"
-  sysl    = "0.15.0"
+  sysl    = "0.18.0"
 }
 
 dependencies {
