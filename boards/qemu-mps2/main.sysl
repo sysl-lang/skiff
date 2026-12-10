@@ -241,7 +241,7 @@ board_first_privilege()
     var board = Board()
     armv7m.set_thread_privilege(kernel.running_unprivileged(&board))
 
-// The standard library's `print` writes through C's `putchar`, and a freestanding image has no C library
+// The standard library's `println` writes through C's `putchar`, and a freestanding image has no C library
 // to supply it, so the console does.
 @export("putchar")
 putchar(c: int) -> int

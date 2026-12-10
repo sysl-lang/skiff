@@ -164,7 +164,7 @@ var q: Queue[2] = Queue([0; 2])
 var b = Board(40)
 val o: *Object = &q
 val port: *Port = &b
-print(o.put(port, 1))
+println(o.put(port, 1))
 ```
 
 is refused (sysl 0.5.0) with "cannot infer the type argument 'P' of 'Queue.send' here — annotate the
@@ -228,7 +228,7 @@ const f[T]() -> u32
         h = 3
     h
 
-print(f[u8]())
+println(f[u8]())
 ```
 
 ```
