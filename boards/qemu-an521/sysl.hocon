@@ -3,9 +3,10 @@
 // The image is built for no floating-point registers, since core 0 of the SSE-200 has none.
 
 package {
-  name    = "qemu-an521"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "qemu-an521"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumb-freestanding", "thumb-freestanding-soft"]
 }
 
 dependencies {

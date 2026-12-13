@@ -3,9 +3,10 @@
 // M4's single-precision one (fpv4-sp-d16).
 
 package {
-  name    = "qemu-mps2"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "qemu-mps2"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumbv7em-freestanding", "thumbv7em-freestanding-dp"]
 }
 
 dependencies {

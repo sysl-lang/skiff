@@ -2,9 +2,10 @@
 // an entry of its own, which calls the scenario here over the board's port.
 
 package {
-  name    = "scenarios"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "scenarios"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumb-freestanding*", "thumbv7*"]
 }
 
 dependencies {

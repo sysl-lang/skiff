@@ -3,9 +3,10 @@
 // ROM starts core 0 on it and holds core 1 until core 0 launches it through the SIO's FIFO.
 
 package {
-  name    = "rp2350"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "rp2350"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumb-freestanding*"]
 }
 
 dependencies {

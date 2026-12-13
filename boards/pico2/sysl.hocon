@@ -3,9 +3,10 @@
 // greets on its own UART and ticks on its own SysTick. Both cores have an FPU, so the image uses it.
 
 package {
-  name    = "pico2"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "pico2"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumb-freestanding"]
 }
 
 dependencies {

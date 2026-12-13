@@ -3,9 +3,10 @@
 // switch, faults that stop a task, kernel calls through SVC, and the PMSAv7 MPU.
 
 package {
-  name    = "armv7m"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "armv7m"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumb-freestanding*", "thumbv7*"]
 }
 
 dependencies {

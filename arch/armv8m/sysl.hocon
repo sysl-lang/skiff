@@ -3,9 +3,10 @@
 // faults, kernel calls) is the armv7m package's, which a Mainline core runs unchanged; a board uses both.
 
 package {
-  name    = "armv8m"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "armv8m"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumb-freestanding*"]
 }
 
 dependencies {

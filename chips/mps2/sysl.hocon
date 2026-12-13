@@ -2,9 +2,10 @@
 // memory map, so one chip package serves both.
 
 package {
-  name    = "mps2"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "mps2"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumbv7*"]
 }
 
 dependencies {

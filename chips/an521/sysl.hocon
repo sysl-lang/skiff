@@ -2,9 +2,10 @@
 // Secure state from reset, so every peripheral here is reached through its Secure alias (0x5xxx_xxxx).
 
 package {
-  name    = "an521"
-  version = "0.0.1"
-  sysl    = "0.18.0"
+  name         = "an521"
+  version      = "0.0.2"
+  sysl         = "0.20.0"
+  only_targets = ["thumb-freestanding*"]
 }
 
 dependencies {
