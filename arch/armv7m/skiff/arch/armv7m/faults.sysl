@@ -24,22 +24,22 @@ asm
         ".thumb_func"
         ".globl skiff_hardfault"
         "skiff_hardfault:"
-        "movs r0, #3"
+        "movs r0, #{HARDFAULT}"
         "b 1f"
         ".thumb_func"
         ".globl skiff_memmanage"
         "skiff_memmanage:"
-        "movs r0, #4"
+        "movs r0, #{MEMMANAGE}"
         "b 1f"
         ".thumb_func"
         ".globl skiff_busfault"
         "skiff_busfault:"
-        "movs r0, #5"
+        "movs r0, #{BUSFAULT}"
         "b 1f"
         ".thumb_func"
         ".globl skiff_usagefault"
         "skiff_usagefault:"
-        "movs r0, #6"
+        "movs r0, #{USAGEFAULT}"
         "1:"
         "mov r1, lr"
         "push {{r4, lr}}"
@@ -69,7 +69,10 @@ private const MSTKERR: u32 = 1 << 4         // the exception frame could not be 
 private const MMARVALID: u32 = 1 << 7       // MMFAR holds the address that faulted
 private const STKOF: u32 = 1 << 20          // a push crossed the stack limit (Armv8-M)
 
+// The four faults' exception numbers: what each entry above puts in r0, and what `task_fault` is given.
+private const HARDFAULT: u32 = 3
 private const MEMMANAGE: u32 = 4
+private const BUSFAULT: u32 = 5
 private const USAGEFAULT: u32 = 6
 
 // EXC_RETURN bit 2: the exception was taken from the process stack.

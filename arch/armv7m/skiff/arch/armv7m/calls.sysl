@@ -62,7 +62,7 @@ trap(number: usize, a0: usize, a1: usize, a2: usize, a3: usize) -> usize
     var result: usize = 0
     asm
         [thumb]
-            "svc 1"
+            "svc {SVC_CALL}"
             in a0 : "r0"
             in a1 : "r1"
             in a2 : "r2"
@@ -119,7 +119,7 @@ private call_thread() -> never
     val result = serve_call()
     asm
         [thumb]
-            "svc 2"
+            "svc {SVC_RETURN}"
             in result : "r0"
         [x86_64, aarch64, riscv64, riscv32, craft, wasm32] unavailable "skiff.arch.armv7m is for Armv7-M cores"
     loop

@@ -38,7 +38,7 @@ error_trace_here[P: Port](p: *P) -> *ErrorTraceStore
     var at: usize = 0
     asm
         [thumb]
-            "svc 3"
+            "svc {SVC_TRACE}"
             out at : "r0"
         [x86_64, aarch64, riscv64, riscv32, craft, wasm32] unavailable "skiff.arch.armv7m is for Armv7-M cores"
     ptr_cast(at)
